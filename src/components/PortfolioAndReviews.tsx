@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, Check, Clock, Star, X } from 'lucide-react';
+import { ArrowUpRight, Check, Clock, X } from 'lucide-react';
 import {
   PORTFOLIO_PROJECTS,
-  CLIENT_REVIEWS,
+  STUDIO_INFO,
   PortfolioProject,
   formatByn,
 } from '../data/detailingData';
@@ -144,52 +144,13 @@ export const PortfolioAndReviews: React.FC<PortfolioAndReviewsProps> = ({
                 Отзывы владельцев автомобилей
               </h3>
             </div>
-            <div className="inline-flex items-center gap-3 px-4 py-2.5 rounded-xl bg-[#12151A] border border-white/[0.08]">
-              <div className="flex items-center gap-0.5 text-[#E7A460]">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-[#E7A460]" />
-                ))}
-              </div>
-              <span className="font-mono text-sm font-semibold text-white">
-                5.0
-              </span>
-              <span className="text-xs text-[#8E96A0]">Яндекс Карты • 118 отзывов</span>
             </div>
-          </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            {CLIENT_REVIEWS.map((review) => (
-              <div
-                key={review.id}
-                className="rounded-2xl bg-[#111317] border border-white/[0.07] p-6 flex flex-col justify-between gap-5"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 mb-4">
-                    <div className="flex items-center gap-0.5 text-[#E7A460]">
-                      {Array.from({ length: review.rating }).map((_, i) => (
-                        <Star key={i} className="w-3.5 h-3.5 fill-[#E7A460]" />
-                      ))}
-                    </div>
-                    <span className="font-mono text-[11px] text-[#7D8590]">
-                      {review.date}
-                    </span>
-                  </div>
-                  <p className="text-sm text-[#CDD4DC] leading-relaxed">
-                    «{review.text}»
-                  </p>
-                </div>
-
-                <div className="pt-4 border-t border-white/[0.07]">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-sm font-semibold text-white">{review.author}</span>
-                    <span className="font-mono text-xs text-[#E7A460]">
-                      {review.car}
-                    </span>
-                  </div>
-                  <div className="text-xs text-[#868E98] mt-1">{review.service}</div>
-                </div>
-              </div>
-            ))}
+          <div className="rounded-2xl bg-[#111317] border border-white/[0.07] p-6 sm:p-8 text-center">
+            <p className="text-sm sm:text-base text-[#CDD4DC]">Будьте первым, кто оставит отзыв о нашей работе</p>
+            <a href={STUDIO_INFO.yandexMapUrl} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#D48B44] hover:bg-[#E7A460] text-[#0A0B0D] text-sm font-semibold">
+              Мы на Яндекс Картах <ArrowUpRight className="w-4 h-4" />
+            </a>
           </div>
         </div>
       </div>

@@ -70,16 +70,6 @@ export interface WorkflowStage {
   description: string;
 }
 
-export interface ClientReview {
-  id: string;
-  author: string;
-  car: string;
-  service: string;
-  date: string;
-  rating: number;
-  text: string;
-}
-
 export interface FaqItem {
   question: string;
   answer: string;
@@ -96,9 +86,13 @@ export const STUDIO_INFO = {
   telegram: 'https://t.me/grafit_minsk',
   instagram: 'https://instagram.com/grafit.minsk',
   viber: 'viber://chat?number=%2B375296845500',
-  yandexMapUrl: 'https://yandex.by/maps/157/minsk/?text=Минск%2C%20ул.%20Тимирязева%2C%2065Б',
+  yandexMapUrl:
+    'https://yandex.by/maps/157/minsk/?text=%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D0%B0%2C%2065%D0%91',
+  yandexMapEmbedUrl:
+    'https://yandex.by/map-widget/v1/?mode=search&z=16&text=%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D0%B0%2C%2065%D0%91',
+  yandexRouteUrl:
+    'https://yandex.by/maps/157/minsk/?mode=routes&rtext=~%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D0%B0%2C%2065%D0%91&rtt=auto',
   googleMapUrl: 'https://www.google.com/maps/search/?api=1&query=Minsk+Timiryazeva+65B',
-  coordinates: '53.9228° N, 27.5106° E',
   legal: 'ООО «Графит Детейлинг Лаб» • УНП 193648215',
 };
 
@@ -468,36 +462,6 @@ export const WORKFLOW_STAGES: WorkflowStage[] = [
     metric: 'Паспорт проекта',
     description:
       'Проводим финальную приёмку вместе с вами под дневным и инспекционным светом. Выдаём гарантийный сертификат и памятку по уходу.',
-  },
-];
-
-export const CLIENT_REVIEWS: ClientReview[] = [
-  {
-    id: 'r1',
-    author: 'Алексей В.',
-    car: 'Zeekr 001 (2024)',
-    service: 'Оклейка зон риска PPF + керамика + экраны',
-    date: 'Февраль 2025',
-    rating: 5,
-    text: 'Пригнал новый Zeekr сразу с автовоза на Тимирязева. Ребята сделали идеальные подвороты — стыков плёнки не видно даже в упор. Плюс поклеили матовую защиту на огромный центральный экран, теперь никаких отпечатков и бликов. Рекомендую!',
-  },
-  {
-    id: 'r2',
-    author: 'Дмитрий К.',
-    car: 'BMW X5 G05',
-    service: 'Восстановительная полировка + Gyeon 9H',
-    date: 'Январь 2025',
-    rating: 5,
-    text: 'Чёрный сапфир за три минских зимы превратился в матовую паутинку. После двух дней в GRAFiT машину реально не узнал — отражение как в чёрном зеркале. Отдельный респект за фотоотчёт в Telegram на каждом этапе.',
-  },
-  {
-    id: 'r3',
-    author: 'Елена М.',
-    car: 'Porsche Macan GTS',
-    service: 'Полный матовый PPF + химчистка кожи',
-    date: 'Декабрь 2024',
-    rating: 5,
-    text: 'Долго выбирала студию в Минске, чтобы перевести кузов в сатин и не переживать за разборку салона и датчиков. Сделали максимально бережно, всё в срок, машина ночевала в тёплом охраняемом боксе. Качество — космос.',
   },
 ];
 

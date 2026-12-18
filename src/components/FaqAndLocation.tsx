@@ -416,7 +416,7 @@ export const FaqAndLocation: React.FC<FaqAndLocationProps> = ({ onOpenBooking })
               {/* Top Overlay Coordinates */}
               <div className="relative z-10 p-4 sm:p-5 flex items-center justify-between gap-2">
                 <span className="font-mono text-[11px] px-3 py-1.5 rounded-lg bg-[#0A0B0D]/85 backdrop-blur-md text-[#C9D0D8] border border-white/10">
-                  {STUDIO_INFO.coordinates}
+                  {STUDIO_INFO.address}
                 </span>
                 <span className="font-mono text-[11px] px-3 py-1.5 rounded-lg bg-[#0A0B0D]/85 backdrop-blur-md text-[#E7A460] border border-[#D48B44]/30">
                   Минск • Центральный р-н
